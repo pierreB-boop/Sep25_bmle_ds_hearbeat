@@ -2,22 +2,20 @@
 
 Ce projet vise à développer un modèle de deep learning capable de classifier des signaux ECG en battements normaux ou pathologiques, en utilisant des techniques de transfer learning.
 
-## 👥 Équipe projet
+## Équipe projet
 Projet réalisé dans le cadre de la formation Data Scientist / ML Engineer par :
 
-- Prénom 1 NOM (GitHub: @user1)
-- Prénom 2 NOM (GitHub: @user2)
-- Prénom 3 NOM (GitHub: @user3)
-- Prénom 4 NOM (GitHub: @user4)
+- Pierre Barbetti (GitHub: @user1)
+- Raphaël Da Silva (GitHub: @user2)
+- Martine Mateus (GitHub: @user3)
+- Laurent Piacentile (GitHub: @user4)
 
-## 🧠 Objectifs techniques
+## Objectifs techniques
 - Analyse de signaux ECG bruts (1D, 125 Hz, 188 points)
 - Classification de battements cardiaques
 - Utilisation de deep learning (CNN 1D, LSTM…)
-- Pré-entraînement non supervisé (autoencodeur, contrastive learning)
-- Fine-tuning supervisé (normal vs pathologique)
 
-## 🗂 Structure du projet
+## Structure du projet
 ```
 ├── data/            # Données brutes et prétraitées
 ├── notebooks/       # EDA, modèles ML, DL
@@ -29,7 +27,6 @@ Projet réalisé dans le cadre de la formation Data Scientist / ML Engineer par 
 └── .gitignore       # Fichiers à exclure
 ```
 
-## 🚀 Lancer le projet
 
 ### 1. Cloner le dépôt
 ```bash
@@ -41,16 +38,6 @@ cd projet-ecg
 ```bash
 pip install -r requirements.txt
 ```
-
-## 🔬 Pipeline de travail
-
-1. Import & visualisation des signaux ECG
-2. Prétraitement & normalisation
-3. Modèles ML (baseline supervisée)
-4. Modèles DL (CNN, LSTM)
-5. Pré-entraînement non supervisé (autoencodeur)
-6. Fine-tuning supervisé (classification binaire)
-7. Évaluation, interprétation, soutenance
 
 ## 📄 Licence
 
